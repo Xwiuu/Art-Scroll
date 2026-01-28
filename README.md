@@ -3,7 +3,7 @@
 ![Project Banner](./public/cover-mover.png)
 *(Substitua este link por um print ou GIF do seu projeto rodando)*
 
-> **Live Demo:** [Insira o Link da Vercel Aqui]
+> **Live Demo:** https://art-scroll.vercel.app
 
 ## 🎨 Sobre o Projeto
 
@@ -60,8 +60,7 @@ Certifique-se de ter o [Node.js](https://nodejs.org/) instalado.
 
 ```
 # 1. Clone o repositório
-git clone [https://github.com/SEU-USUARIO/art-scroll.git](https://github.com/SEU-USUARIO/art-scroll.git)
-
+git clone (https://github.com/Xwiuu/Art-Scroll.git]
 # 2. Entre na pasta
 cd art-scroll
 
