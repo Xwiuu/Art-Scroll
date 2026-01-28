@@ -348,7 +348,7 @@ onBeforeUnmount(() => {
         </p>
         <div class="menu-credits">
           <div class="credit-block">
-            <span>DESIGN & CODE</span><strong>SEU NOME</strong>
+            <span>DESIGN & CODE</span><strong>WILLIAM REIS</strong>
           </div>
           <div class="credit-block">
             <span>STACK</span><strong>VUE 3 · GSAP · LENIS</strong>
